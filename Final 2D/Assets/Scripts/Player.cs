@@ -15,7 +15,7 @@ public class Player : MonoBehaviour
     [SerializeField] private float _jump;
 
     private bool _facingLeft;
-    private bool _isGrounded;
+    private bool _isGrounded = true;
 
     // ------------------------------------------------------------------------
     // Add a built-in UNITY METHOD that runs EVERY FRAME.
