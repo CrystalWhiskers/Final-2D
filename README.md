@@ -11,10 +11,10 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+This is great! I'm not immediately noticing any big bugs and everything from the checklist seems to be present. There was a bug I got where I wasn't able to jump, but it happened once and never again so I'm sure it's fine.
 
 #### Report 2
-TODO.
+you did really great here! you even did a lot of the things for milestone 2 as well which is sick. i think the one thing i would say is just to be careful about how difficult it is to move around your space. it can be kinda difficult to get to certain checklist items because the shelves and ground items make it tight to move. this is the most ultimate nitpick of all time though, it's really great.
 
 ### Milestone 2
 #### Report 1
