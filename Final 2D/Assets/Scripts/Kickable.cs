@@ -31,6 +31,11 @@ public class Kickable : MonoBehaviour
         // Let the GameController know this object was kicked.
         _gameController.Kicked(gameObject, _rarity);
 
+        if (_wasKicked)
+        {
+            return;
+        }
+
     }
 
     // ------------------------------------------------------------------------
