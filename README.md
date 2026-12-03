@@ -20,10 +20,12 @@ you did really great here! you even did a lot of the things for milestone 2 as w
 
 ### Milestone 2
 #### Report 1
-TODO.
+this looks pretty good to me, i dont really have any notes! i wasn't able to see any errors, it looks like you got all the things in the rubric. after playing a couple of rounds i wasn't able to get the can't jump bug, so maybe it's fine? might just be a weird thing with the colliders though idk
+
+i think this is great!
 
 #### Report 2
-TODO.
+Hello, the game seems good! you hit all the points in the rubric, though i think I do know how to get the "can't jump" bug. It's when the player is standing on a kickable object, probably because it doesn't count as the ground in your code. just a little addition in the code should resolve it!
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
